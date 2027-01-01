@@ -90,6 +90,7 @@
 ## Binary Search
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0278-first-bad-version](https://github.com/Aswinpt2004/DSA_Daily/tree/main/0278-first-bad-version/) | Easy |
 | [3312-sorted-gcd-pair-queries](https://github.com/Aswinpt2004/DSA_Daily/tree/master/3312-sorted-gcd-pair-queries) |
 ## Combinatorics
 | Problem Name | Difficulty |
@@ -142,6 +143,10 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0021-merge-two-sorted-lists](https://github.com/Aswinpt2004/DSA_Daily/tree/main/0021-merge-two-sorted-lists/) | Easy |
+## Interactive
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0278-first-bad-version](https://github.com/Aswinpt2004/DSA_Daily/tree/main/0278-first-bad-version/) | Easy |
 <!---LeetCode Topics End-->ode Topics Start-->
 # LeetCode Topics
 ## Array
